@@ -4,6 +4,7 @@ import android.content.Intent
 import androidx.appcompat.app.AppCompatActivity
 import android.os.Bundle
 import android.widget.Toast
+import com.het.mqtt.devicesdk.MqttSdk
 import kotlinx.android.synthetic.main.activity_main.*
 import kotlinx.coroutines.CoroutineName
 import kotlinx.coroutines.Dispatchers
@@ -43,6 +44,8 @@ class MainActivity : AppCompatActivity() {
           //  Toast.makeText(this,"暂无功能",0).show()
         Text01().suspendTest1()
         }
+
+
 
     }
 
